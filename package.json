@@ -87,7 +87,7 @@
     "dictionary-en": "^4.0.0",
     "esbuild": "^0.28.2",
     "eslint-plugin-custom-elements": "^0.0.8",
-    "glob": "^14.0.6",
+    "glob": "^15.0.0",
     "markdown-it": "^15.0.3",
     "markdown-it-github-headings": "^2.0.1",
     "markdownlint-cli": "^0.50.0",
@@ -128,10 +128,10 @@
     "string-to-template-literal": "^3.0.0",
     "stylelint": "^18.1.0",
     "stylelint-config-standard": "^41.1.0",
-    "stylelint-media-use-custom-media": "^4.1.0",
-    "stylelint-use-logical": "^2.1.3",
-    "stylelint-use-nesting": "^6.0.2",
-    "stylelint-value-no-unknown-custom-properties": "^6.1.1"
+    "stylelint-media-use-custom-media": "^5.0.0",
+    "stylelint-use-logical": "^3.0.0",
+    "stylelint-use-nesting": "^7.0.0",
+    "stylelint-value-no-unknown-custom-properties": "^7.0.0"
   },
   "overrides": {
     "stylelint-use-logical": {
