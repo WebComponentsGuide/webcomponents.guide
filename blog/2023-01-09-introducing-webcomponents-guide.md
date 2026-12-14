@@ -95,7 +95,7 @@ the [Learn][learn] section then your input would be invaluable to countless deve
 [mdn-ce-v0]: https://developer.mozilla.org/en-US/docs/Web/API/Document/registerElement
 [lit]: https://lit.dev/docs/
 [vue]: https://vuejs.org/guide/introduction.html
-[svelte]: https://svelte.dev/tutorial/basics
+[svelte]: https://svelte.dev/tutorial/svelte/welcome-to-svelte
 [react]: https://reactjs.org/docs/getting-started.html
 [remix]: https://remix.run/docs/en/v1
 [owl]: https://knowyourmeme.com/memes/how-to-draw-an-owl
