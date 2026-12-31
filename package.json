@@ -87,7 +87,7 @@
     "dictionary-en": "^4.0.0",
     "esbuild": "^0.28.2",
     "eslint-plugin-custom-elements": "^0.0.8",
-    "glob": "^14.0.6",
+    "glob": "^15.0.0",
     "markdown-it": "^15.0.3",
     "markdown-it-github-headings": "^2.0.1",
     "markdownlint-cli": "^0.50.0",
